@@ -1,3 +1,6 @@
 {
+  "functions": {
+    "api/banner.js": { "includeFiles": "images/**" }
+  },
   "rewrites": [{ "source": "/banner", "destination": "/api/banner" }]
 }
